@@ -2086,5 +2086,17 @@
     "data": "2026-11-30",
     "horaInicio": "09:00",
     "horaFim": "12:00"
+  },
+  {
+    "id": "mx3i0tnwghhp7nt",
+    "nome": "Matheus Cavalcanti",
+    "setor": "Aquila",
+    "telefone": "81995784681",
+    "email": "matheus.cavalcanti@aquila.com.br",
+    "descricao": "Reunião",
+    "pin": "1234",
+    "data": "2026-11-30",
+    "horaInicio": "13:00",
+    "horaFim": "16:00"
   }
 ]
