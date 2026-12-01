@@ -2110,5 +2110,17 @@
     "data": "2026-12-02",
     "horaInicio": "14:30",
     "horaFim": "17:00"
+  },
+  {
+    "id": "mx5395hbhb5qab5",
+    "nome": "João Carlos",
+    "setor": "Emprel",
+    "telefone": "81988836156",
+    "email": "tatianamendes@recife.pe.gov.br",
+    "descricao": "Reunião alinhamento - brasilia",
+    "pin": "1234",
+    "data": "2026-12-10",
+    "horaInicio": "10:00",
+    "horaFim": "12:00"
   }
 ]
