@@ -2098,5 +2098,17 @@
     "data": "2026-11-30",
     "horaInicio": "13:00",
     "horaFim": "16:00"
+  },
+  {
+    "id": "mx4orefrmbyhsof",
+    "nome": "Danilo Pereira",
+    "setor": "CIE",
+    "telefone": "81997512618",
+    "email": "daniloperei@gmail.com",
+    "descricao": "Reunião distrital- CHUVAS INTENSAS",
+    "pin": "1639",
+    "data": "2026-12-02",
+    "horaInicio": "14:30",
+    "horaFim": "17:00"
   }
 ]
