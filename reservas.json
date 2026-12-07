@@ -2146,5 +2146,17 @@
     "data": "2026-12-07",
     "horaInicio": "14:00",
     "horaFim": "14:30"
+  },
+  {
+    "id": "mxdorwj8l9vagu7",
+    "nome": "Marcella Abath",
+    "setor": "Vigilancia",
+    "telefone": "81988836156",
+    "email": "tatianamendes@recife.pe.gov.br",
+    "descricao": "Reuniao",
+    "pin": "1234",
+    "data": "2026-12-11",
+    "horaInicio": "13:30",
+    "horaFim": "17:00"
   }
 ]
