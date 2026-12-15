@@ -2218,5 +2218,17 @@
     "data": "2026-12-14",
     "horaInicio": "15:00",
     "horaFim": "17:00"
+  },
+  {
+    "id": "mxoqsho6h9fgdfj",
+    "nome": "Camila Borges da Silva",
+    "setor": "Cop",
+    "telefone": "81993012473",
+    "email": "camila.borges@recife.pe.gov.br",
+    "descricao": "Copa feminina",
+    "pin": "3269",
+    "data": "2026-12-17",
+    "horaInicio": "14:00",
+    "horaFim": "16:00"
   }
 ]
