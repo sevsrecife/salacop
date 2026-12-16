@@ -2266,5 +2266,17 @@
     "data": "2026-12-16",
     "horaInicio": "15:30",
     "horaFim": "17:00"
+  },
+  {
+    "id": "mxq2n77y077mb6h",
+    "nome": "Camila Borges da Silva",
+    "setor": "Assessoria",
+    "telefone": "81993012473",
+    "email": "camila.borges@recife.pe.gov.br",
+    "descricao": "Observatório/conecta",
+    "pin": "3269",
+    "data": "2026-12-18",
+    "horaInicio": "14:00",
+    "horaFim": "16:00"
   }
 ]
