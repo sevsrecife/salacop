@@ -2290,5 +2290,17 @@
     "data": "2026-12-17",
     "horaInicio": "09:00",
     "horaFim": "10:00"
+  },
+  {
+    "id": "mxrys2u05dj514w",
+    "nome": "Juliana Ribeiro",
+    "setor": "CIE Recife",
+    "telefone": "81981368876",
+    "email": "julianaribeiro@recife.pe.gov.br",
+    "descricao": "Painel Calor - GAT 4 - PET UFPE",
+    "pin": "2403",
+    "data": "2027-01-12",
+    "horaInicio": "14:30",
+    "horaFim": "16:30"
   }
 ]
